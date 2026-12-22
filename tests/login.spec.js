@@ -16,7 +16,7 @@ test ('Login fails with wrong password', async({page})=>{
 }
 );
 
-test ('locked username shows error', async ({page})=>{
+test ('locked user shows error', async ({page})=>{
     await page.goto('https://www.saucedemo.com');
     await page.locator('#user-name').fill('locked_out_user');
     await page.locator('#password').fill('secret_sauce');
